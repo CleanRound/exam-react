@@ -1,4 +1,4 @@
-import Hero from '../components/Hero';
+import Hero from '../Components/Hero';
 import TrendingCollections from '../Components/TrendingCollections';
 import TopCreators from '../Components/TopCreators';
 import Categories from '../Components/Categories';

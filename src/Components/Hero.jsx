@@ -47,7 +47,7 @@ const Hero = () => {
           </div>
         </div>
 
-        <NavLink to="/nft-page">
+        <NavLink to="/marketplace">
           <div
             onClick={() => {
               scrollTo(0, 0);

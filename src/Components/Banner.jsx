@@ -10,7 +10,6 @@ const Banner = () => {
   return (
     <div className="my-3">
       <div className="w-full h-[660px] flex flex-col justify-center items-center bg-highlight-img bg-cover bg-no-repeat bg-center">
-        {/* <img src={assets.nft_highlight} alt="" className="w-full h-[660px] bg-"/> */}
         <div className="  relative  bg-gradient-to-t from-cta to-transparent w-full h-full  ">
           <div className="absolute bottom-0  flex flex-col sm:flex-row items-center px-10 sm:px-20 lg:px-32  pb-14 w-full">
             <div className="w-full flex flex-col gap-6 sm:gap-8 py-4">

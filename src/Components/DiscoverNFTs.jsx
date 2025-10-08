@@ -19,7 +19,6 @@ const DiscoverNFTs = () => {
           </p>
         </div>
 
-        {/* Button is hidden on mobile and flex on md+ */}
         <div className="hidden sm:flex">
           <NavLink to="/marketplace">
             <button
