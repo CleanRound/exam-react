@@ -12,7 +12,6 @@ const CreateAccount = () => {
         className="w-full sm:w-[400px] lg:w-[500px]  xl:w-[610px] h-96 sm:h-[530px] lg:h-[640px] object-cover"
       />
       <div className="flex flex-col justify-center w-full sm:w-[400px] lg:w-[500px]  xl:w-[610px]  px-8 py-5 lg:py-12 lg:gap-10">
-
         <div className="w-full xl:w-[75%]">
           <p className="text-4xl lg:text-5xl font-semibold text-white mb-5">
             Create account
@@ -22,7 +21,6 @@ const CreateAccount = () => {
             selling NFTs.
           </p>
         </div>
-
 
         <div className="w-full lg:w-80 flex flex-col space-y-5">
           <InputButton
@@ -72,7 +70,5 @@ const InputButton = ({ icon, label, type, placeholder }) => {
     </div>
   );
 };
-
-
 
 export default CreateAccount;

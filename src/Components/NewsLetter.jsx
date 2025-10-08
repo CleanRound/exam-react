@@ -25,7 +25,7 @@ const NewsLetter = () => {
               className="w-full h-12  rounded-lg outline-none border-none bg-transparent text-primary text-base"
               required
             />
-            <button className="nav-button bg-cta w-full  h-12  rounded-[20px] hover:skew-y-2 ">
+            <button className="nav-button bg-cta w-full  h-12  rounded-[20px] scale-animation">
               <img src={subscribe} alt="" className="w-4 h-4 lg:w-5 sm:h-5" />
               <p>Subscribe</p>
             </button>

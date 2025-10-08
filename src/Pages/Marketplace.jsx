@@ -1,21 +1,23 @@
 import search_icon from '../assets/icons/search_icon.png';
 import SingleNFT from '../Components/SingleNFT';
-import { useContext , useMemo, useState} from 'react';
+import { useContext, useMemo, useState } from 'react';
 import { CreatorContext } from '../context/CreatorContext';
 
 const Marketplace = () => {
   const { top_creators } = useContext(CreatorContext);
   const [query, setQuery] = useState('');
   const filtered = useMemo(() => {
-  const q = query.trim().toLowerCase();
-  if (!q) return top_creators;
-  return top_creators.filter((item) => {
-    const name = String(item?.name ?? '').toLowerCase();
-    const title = String(item?.title ?? '').toLowerCase();
-    const tags = Array.isArray(item?.tags) ? item.tags.join(' ').toLowerCase() : '';
-    return name.includes(q) || title.includes(q) || tags.includes(q);
-  });
-}, [top_creators, query]);
+    const q = query.trim().toLowerCase();
+    if (!q) return top_creators;
+    return top_creators.filter((item) => {
+      const name = String(item?.name ?? '').toLowerCase();
+      const title = String(item?.title ?? '').toLowerCase();
+      const tags = Array.isArray(item?.tags)
+        ? item.tags.join(' ').toLowerCase()
+        : '';
+      return name.includes(q) || title.includes(q) || tags.includes(q);
+    });
+  }, [top_creators, query]);
 
   return (
     <>
@@ -63,12 +65,9 @@ const Marketplace = () => {
         </div>
       </div>
 
-
       <div className="px-10 sm:px-20 xl:px-40 py-20 ">
         {filtered.length === 0 ? (
-          <p className="text-[#858584]">
-            No results for “{query}”.
-          </p>
+          <p className="text-[#858584]">No results for “{query}”.</p>
         ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
             {filtered.map((nft, idx) => (

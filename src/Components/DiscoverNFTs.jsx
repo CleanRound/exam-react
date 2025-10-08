@@ -36,8 +36,29 @@ const DiscoverNFTs = () => {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
         {top_creators.slice(0, 3).map((nft, idx) => (
-          <SingleNFT nft={nft} key={idx} />
+          <div
+            key={nft.id ?? idx}
+            className={`min-w-0 ${
+              idx === 2 ? 'block sm:hidden lg:block' : 'block'
+            }`}
+          >
+            <SingleNFT nft={nft} />
+          </div>
         ))}
+      </div>
+
+      <div className="block sm:hidden mt-6">
+        <NavLink to="/marketplace">
+          <button
+            onClick={() => {
+              scrollTo(0, 0);
+            }}
+            className="nav-button scale-animation border-2 bg-transparent border-cta w-full px-6 py-3"
+          >
+            <img src={assets.eye_icon} alt="See all" width={20} height={20} />
+            <p>See All</p>
+          </button>
+        </NavLink>
       </div>
     </div>
   );

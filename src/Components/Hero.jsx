@@ -2,7 +2,7 @@ import { assets } from '../assets/constants';
 import hero_img from '../assets/images/hero_img.png';
 import { top_creators } from '../assets/constants';
 import { NavLink } from 'react-router-dom';
-import { useNavigate} from 'react-router-dom'
+import { useNavigate } from 'react-router-dom';
 
 const Hero = () => {
   const navigate = useNavigate();
@@ -22,12 +22,18 @@ const Hero = () => {
             sell art from more than 20k NFT artists.
           </p>
           <div className="hidden sm:flex">
-            <button className="nav-button scale-animation bg-cta w-full sm:w-52  px-6 py-3 mt-3    " onClick={() => { navigate('/sign-up'); scrollTo(0, 0); }}>
+            <button
+              className="nav-button scale-animation bg-cta w-full sm:w-52  px-6 py-3 mt-3    "
+              onClick={() => {
+                navigate('/sign-up');
+                scrollTo(0, 0);
+              }}
+            >
               <img src={assets.rocket} alt="" width={20} height={20} />
               <p>Get Started</p>
             </button>
           </div>
-          <div className="w-full flex items-center gap-8 mt-3">
+          <div className="w-full hidden sm:flex items-center gap-8 mt-3">
             <div className="flex flex-col gap-2">
               <p className="text-2xl font-bold font-monospace">240k+</p>
               <p className="text-sm sm:text-xl font-normal font-worksans">
@@ -80,6 +86,34 @@ const Hero = () => {
             </div>
           </div>
         </NavLink>
+
+        <div className="block sm:hidden">
+          <button
+            className="nav-button scale-animation bg-cta w-full sm:w-52  px-6 py-3 mt-3    "
+            onClick={() => {
+              navigate('/sign-up');
+              scrollTo(0, 0);
+            }}
+          >
+            <img src={assets.rocket} alt="" width={20} height={20} />
+            <p>Get Started</p>
+          </button>
+        </div>
+
+        <div className="w-full flex sm:hidden items-center justify-between gap-8 mt-3 max-w-md mx-auto">
+          <div className="flex flex-col gap-2">
+            <p className="text-2xl font-bold font-monospace">240k+</p>
+            <p className="text-sm font-worksans">Total Sale</p>
+          </div>
+          <div className="flex flex-col gap-2">
+            <p className="text-2xl font-bold font-monospace">100k+</p>
+            <p className="text-sm   ">Auctions</p>
+          </div>
+          <div className="flex flex-col gap-2 ">
+            <p className="text-2xl font-bold font-monospace ">180k+</p>
+            <p className="text-sm font-worksans ">Artists</p>
+          </div>
+        </div>
       </div>
     </section>
   );

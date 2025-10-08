@@ -36,8 +36,8 @@ const Footer = () => {
               <p>NFT marketplace UI created with Anima for Figma.</p>
               <div>
                 <p>Join our community</p>
-                <div className="flex gap-3 mt-2">
-                <a
+                <div className="flex gap-3 mt-2 mb-8 sm:mb-0">
+                  <a
                     href="https://discord.com/"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -125,7 +125,7 @@ const Footer = () => {
               className="w-full h-12  rounded-lg outline-none border-none bg-transparent text-primary text-base"
               required
             />
-            <button className="nav-button bg-cta w-full  h-14  rounded-[20px] hover:skew-y-2 ">
+            <button className="nav-button bg-cta w-full  h-14  rounded-[20px] scale-animation ">
               <img src={subscribe} alt="" className="w-4 h-4 lg:w-5 sm:h-5" />
               <p>Subscribe</p>
             </button>

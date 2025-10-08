@@ -69,14 +69,12 @@ const Artist = () => {
             </div>
           </div>
 
-
           <div className="w-full">
             <h2 className="text-2xl text-[#858584] font-semibold font-monospace mb-3">
               Bio
             </h2>
             <p className="text-[22px] text-white">{selectedCreator.bio}</p>
           </div>
-
 
           <div className="w-[60%] flex flex-col gap-5  ">
             <div>
@@ -85,43 +83,42 @@ const Artist = () => {
               </p>
               <div className="flex gap-3 mt-2">
                 <a
-                    href="https://discord.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Discord"
-                  >
-                    <img src={discord} alt="" className="w-6 h-6" />
-                  </a>
-                  <a
-                    href="https://www.youtube.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="YouTube"
-                  >
-                    <img src={youtube} alt="" className="w-6 h-6" />
-                  </a>
-                  <a
-                    href="https://x.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Twitter"
-                  >
-                    <img src={twitter} alt="" className="w-6 h-6" />
-                  </a>
-                  <a
-                    href="https://www.instagram.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Instagram"
-                  >
-                    <img src={instagram} alt="" className="w-6 h-6" />
-                  </a>
+                  href="https://discord.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Discord"
+                >
+                  <img src={discord} alt="" className="w-6 h-6" />
+                </a>
+                <a
+                  href="https://www.youtube.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="YouTube"
+                >
+                  <img src={youtube} alt="" className="w-6 h-6" />
+                </a>
+                <a
+                  href="https://x.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Twitter"
+                >
+                  <img src={twitter} alt="" className="w-6 h-6" />
+                </a>
+                <a
+                  href="https://www.instagram.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram"
+                >
+                  <img src={instagram} alt="" className="w-6 h-6" />
+                </a>
               </div>
             </div>
           </div>
         </div>
       </div>
-
 
       <div className="   max-container pt-5 flex justify-between items-center border-t-2 border-secondary">
         <div className="w-[105px] sm:w-1/2 flex justify-center items-center gap-3 px-3 sm:px-8 border-b-2 border-[#858584] cursor-pointer ">
@@ -149,7 +146,6 @@ const Artist = () => {
           </p>
         </div>
       </div>
-
 
       <div className=" max-container py-20 ">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-8 ">

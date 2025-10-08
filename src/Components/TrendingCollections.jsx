@@ -13,11 +13,16 @@ const TrendingCollections = () => {
           </p>
         </div>
 
-
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-14 md:gap-8 ">
-          <CollectionItem />
-          <CollectionItem />
-          <CollectionItem />
+          <div className="block">
+            <CollectionItem />
+          </div>
+          <div className="hidden sm:block">
+            <CollectionItem />
+          </div>
+          <div className="hidden lg:block">
+            <CollectionItem />
+          </div>
         </div>
       </div>
     </div>

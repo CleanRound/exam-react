@@ -101,7 +101,7 @@ const NFTpage = () => {
               </div>
             </div>
           </div>
-          <div className="mt-5">
+          <div className="mt-5  max-w-sm mx-auto lg:mx-0">
             <CountDownTimer />
           </div>
         </div>

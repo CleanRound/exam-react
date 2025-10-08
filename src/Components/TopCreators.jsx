@@ -11,7 +11,6 @@ const TopCreators = () => {
   return (
     <div className="max-container">
       <div className="container mx-auto px-4">
-
         <div className="flex flex-col sm:flex-row justify-between items-center gap-8 sm:gap-24">
           <div>
             <h3 className="text-3xl md:text-[38px] font-semibold ">
@@ -22,19 +21,20 @@ const TopCreators = () => {
             </p>
           </div>
 
-          <NavLink to="/rankings">
-            <button
-              onClick={() => {
-                scrollTo(0, 0);
-              }}
-              className="nav-button scale-animation border-2 bg-transparent border-cta w-full sm:w-52  px-6 py-3 mt-3    "
-            >
-              <img src={assets.rocket} alt="" width={20} height={20} />
-              <p>Rankings</p>
-            </button>
-          </NavLink>
+          <div className="hidden sm:block">
+            <NavLink to="/rankings">
+              <button
+                onClick={() => {
+                  scrollTo(0, 0);
+                }}
+                className="nav-button scale-animation border-2 bg-transparent border-cta w-full sm:w-52  px-6 py-3 mt-3    "
+              >
+                <img src={assets.rocket} alt="" width={20} height={20} />
+                <p>Rankings</p>
+              </button>
+            </NavLink>
+          </div>
         </div>
-
 
         <NavLink to="/artist">
           <div
@@ -48,6 +48,20 @@ const TopCreators = () => {
             ))}
           </div>
         </NavLink>
+
+        <div className="block sm:hidden mt-6">
+          <NavLink to="/rankings">
+            <button
+              onClick={() => {
+                scrollTo(0, 0);
+              }}
+              className="nav-button scale-animation border-2 bg-transparent border-cta w-full px-6 py-3"
+            >
+              <img src={assets.rocket} alt="" width={20} height={20} />
+              <p>Rankings</p>
+            </button>
+          </NavLink>
+        </div>
       </div>
     </div>
   );

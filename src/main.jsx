@@ -9,5 +9,5 @@ createRoot(document.getElementById('root')).render(
     <CreatorContextProvider>
       <App />
     </CreatorContextProvider>
-  </BrowserRouter>
+  </BrowserRouter>,
 );

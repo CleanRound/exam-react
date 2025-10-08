@@ -41,5 +41,4 @@ const WalletButton = ({ icon, label }) => {
   );
 };
 
-
 export default ConnectaWallet;

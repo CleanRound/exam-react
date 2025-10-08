@@ -2,7 +2,6 @@ import { NavLink } from 'react-router-dom';
 import { useContext } from 'react';
 import { CreatorContext } from '../context/CreatorContext';
 
-
 const SingleNFT = ({ nft }) => {
   const { setSelectedNFT } = useContext(CreatorContext);
   return (
@@ -50,11 +49,9 @@ const SingleNFT = ({ nft }) => {
             </div>
           </div>
         </div>
-        
       </NavLink>
     </div>
   );
 };
-
 
 export default SingleNFT;
