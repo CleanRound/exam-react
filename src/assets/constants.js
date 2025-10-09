@@ -64,8 +64,14 @@ import close from './icons/close.svg';
 import hero_img from './images/hero_img.png';
 import rocket from './icons/rocket.png';
 import pri_placeholder from './images/pri_placeholder-1.png';
+import pri_placeholder_2 from './images/pri_placeholder-2.png';
+import pri_placeholder_3 from './images/pri_placeholder-3.png';
 import sec_placeholder_1 from './images/sec_placeholder_1.png';
 import sec_placeholder_2 from './images/sec_placeholder_2.png';
+import sec_placeholder_2_1 from './images/sec_placeholder-2_1.png';
+import sec_placeholder_2_2 from './images/sec_placeholder-2_2.png';
+import sec_placeholder_3_1 from './images/sec_placeholder-3_1.png';
+import sec_placeholder_3_2 from './images/sec_placeholder-3_2.png';
 import nft_highlight from './images/nft_highlight.png';
 import eye_icon from './icons/Eye.png';
 
@@ -81,8 +87,14 @@ export const assets = {
   hero_img,
   rocket,
   pri_placeholder,
+  pri_placeholder_2,
+  pri_placeholder_3,
   sec_placeholder_1,
   sec_placeholder_2,
+  sec_placeholder_2_1,
+  sec_placeholder_2_2,
+  sec_placeholder_3_1,
+  sec_placeholder_3_2,
   nft_highlight,
   eye_icon,
 };

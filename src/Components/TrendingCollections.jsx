@@ -1,6 +1,11 @@
 import CollectionItem from './CollectionItem';
+import { assets } from '../assets/constants';
+import { useContext } from 'react';
+import { CreatorContext } from '../context/CreatorContext';
 
 const TrendingCollections = () => {
+  const { top_creators } = useContext(CreatorContext);
+
   return (
     <div className="max-container">
       <div className="container mx-auto px-4">
@@ -13,15 +18,89 @@ const TrendingCollections = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-14 md:gap-8 ">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-14 md:gap-8">
           <div className="block">
-            <CollectionItem />
+            <CollectionItem
+              main={{
+                image: assets.pri_placeholder,
+                to: '/nft-page',
+                selectTitle: 'Psycho Dog',
+              }}
+              thumbs={[
+                {
+                  image: assets.sec_placeholder_1,
+                  to: '/nft-page',
+                  selectTitle: 'Cat from future',
+                },
+                {
+                  image: assets.sec_placeholder_2,
+                  to: '/nft-page',
+                  selectTitle: 'Designer Bear',
+                },
+              ]}
+              moreTo="/marketplace"
+              title="Design Animals"
+              author={{
+                avatar: top_creators[13].avatar,
+                name: top_creators[13].name,
+              }}
+            />
           </div>
+
           <div className="hidden sm:block">
-            <CollectionItem />
+            <CollectionItem
+              main={{
+                image: assets.pri_placeholder_2,
+                to: '/nft-page',
+                selectTitle: 'Magic Mushroom 0325',
+              }}
+              thumbs={[
+                {
+                  image: assets.sec_placeholder_2_1,
+                  to: '/nft-page',
+                  selectTitle: 'Magic Mushroom 0325',
+                },
+                {
+                  image: assets.sec_placeholder_2_2,
+                  to: '/nft-page',
+                  selectTitle: 'Magic Mushroom 0325',
+                },
+              ]}
+              moreTo="/marketplace"
+              title="Magic Mushrooms"
+              author={{
+                avatar: top_creators[0].avatar,
+                name: top_creators[0].name,
+              }}
+            />
           </div>
+
           <div className="hidden lg:block">
-            <CollectionItem />
+            <CollectionItem
+              main={{
+                image: assets.pri_placeholder_3,
+                to: '/nft-page',
+                selectTitle: 'Dancing Robot 0312',
+              }}
+              thumbs={[
+                {
+                  image: assets.sec_placeholder_3_1,
+                  to: '/nft-page',
+                  selectTitle: 'Dancing Robot 0375',
+                },
+                {
+                  image: assets.sec_placeholder_3_2,
+                  to: '/nft-page',
+                  selectTitle: 'Dancing Robot 0024',
+                },
+              ]}
+              moreTo="/marketplace"
+              title="Disco Machines"
+              author={{
+                avatar: top_creators[4].avatar,
+                name: top_creators[4].name,
+              }}
+            />
           </div>
         </div>
       </div>

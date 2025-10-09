@@ -3,9 +3,14 @@ import hero_img from '../assets/images/hero_img.png';
 import { top_creators } from '../assets/constants';
 import { NavLink } from 'react-router-dom';
 import { useNavigate } from 'react-router-dom';
+import { useContext } from 'react';
+import { CreatorContext } from '../context/CreatorContext';
 
 const Hero = () => {
   const navigate = useNavigate();
+  const { setSelectedNFT } = useContext(CreatorContext);
+  const getNftByTitle = (title) =>
+    top_creators.find((n) => (n.title || n.name) === title);
   return (
     <section className="max-container">
       <div className="w-full flex flex-col md:flex-row gap-8">
@@ -53,9 +58,11 @@ const Hero = () => {
           </div>
         </div>
 
-        <NavLink to="/marketplace">
+        <NavLink to="/nft-page">
           <div
             onClick={() => {
+              const nft = getNftByTitle('Space Tales');
+              if (nft) setSelectedNFT(nft);
               scrollTo(0, 0);
             }}
             className="flex-1 "
@@ -63,21 +70,21 @@ const Hero = () => {
             <div className="max-w-md mx-auto scale-animation">
               <img src={hero_img} alt="Hero" className="w-full rounded-t-xl" />
               <div className="bg-secondary p-5 rounded-b-xl">
-                <h2 className="text-2xl font-semibold mb-3">Space Walking</h2>
+                <h2 className="text-2xl font-semibold mb-3">Space Tales</h2>
                 <div className="flex items-center gap-3">
                   <img
-                    src={top_creators[0].image}
+                    src={top_creators[19].avatar}
                     alt="Avatar"
                     className="w-10 h-10 rounded-full"
                   />
                   <div>
                     <p className="text-lg font-semibold">
-                      {top_creators[0].name}
+                      {top_creators[19].name}
                     </p>
                     <p className="text-base text-gray-400">
                       Total Sales:{' '}
                       <span className="text-white font-semibold font-monospace">
-                        {top_creators[0].volume}
+                        {top_creators[19].volume}
                       </span>
                     </p>
                   </div>
